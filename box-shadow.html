@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: aliceblue;
+    padding: 40px;
+    text-align: center;
+  }
+  h2 {
+    margin-top: 40px;
+    color: #333;
+  }
+
+  .box {
+    width: 250px;
+    height: 120px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: beige;
+    border: 1px solid #ccc;
+    font-weight: bold;
+  }
+
+  /* outset shadow (default) */
+  .outset-shadow {
+    box-shadow: 6px 6px 12px black;
+  }
+
+  /* inset shadow */
+  .inset-shadow {
+    box-shadow: 4px 4px 10px black;
+  }
+
+  /* both : outset + inset */
+
+  .box-shadow {
+    box-shadow: 6px 6px black, inset 4px 15px 10px black;
+  }
+
+  .multiple-shadow {
+     box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.4),
+    -4px -4px 12px rgba(0, 0, 0, 0.4),
+    -4px -4px 12px rgba(0, 0, 0, 0.4),
+     3px 7px 12px rgba(0, 0, 0, 0.4);
+  }
+ </style>
+  <title>Document</title>
+</head>
+<body>
+  <h1>CSS box-shadow property</h1>
+  <h2>outset shadow</h2>
+  <div class="box outset-shadow">outset shadow</div>
+
+   <h2>inset shadow</h2>
+  <div class="box inset-shadow">inset shadow</div>
+
+   <h2>Bothset shadow</h2>
+  <div class="box both-shadows">bothset shadow</div>
+
+  
+   <h2>Multiple-shadow</h2>
+  <div class=" box multiple-shadow">Multiple-shadow</div>
+
+</body>
+</html>

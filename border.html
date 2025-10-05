@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Border Properties Example</title>
+  <style>
+
+    .custom-border {
+      border-width: 10px 10px 10px 10px;     /* top right bottom left */
+      border-style: solid solid solid solid;
+      border-color: red green blue orange;
+      text-align: center;
+      padding: 20px;
+      margin: 30px;
+    }
+   
+     .shorthand {
+      border: 3px solid blue;
+      padding: 10px;
+      margin: 10px;
+    }
+
+    .width-style-color {
+      border-width: 5px;
+      border-style: double;
+      border-color: green;
+      padding: 10px;
+      margin: 10px;
+    }
+
+    .border-radius {
+      border: 2px solid red;
+      border-radius: 15px;
+      padding: 10px;
+      margin: 10px;
+    }
+
+    .individual-sides {
+      border-top: 3px solid orange;
+      border-right: 3px dashed purple;
+      border-bottom: 3px dotted teal;
+      border-left: 3px double brown;
+      padding: 10px;
+      margin: 10px;
+    }
+
+    .no-border {
+      border: none;
+      padding: 10px;
+      margin: 10px;
+      background-color: #eee;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Border Properties Examples</h2>
+
+  <div class="shorthand">
+    <strong>Shorthand Border:</strong> border: 3px solid blue;
+  </div>
+
+  <div class="width-style-color">
+    <strong>Individual Properties:</strong> width, style, color
+  </div>
+
+  <div class="border-radius">
+    <strong>Border Radius:</strong> Rounded corners with border-radius
+  </div>
+
+  <div class="individual-sides">
+    <strong>Different Borders for Each Side</strong>
+  </div>
+
+  <div class="no-border">
+    <strong>No Border:</strong> border: none;
+  </div>
+
+<div class="custom-border">
+     hello world
+</div>
+  
+</body>
+</html>

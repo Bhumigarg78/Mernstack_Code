@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nested Flexbox</title>
+  <style>
+    .container {
+      border: 2px solid black;
+      padding: 10px;
+    }
+
+    .box {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .item {
+      background: tomato;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .itemHead{
+      display: flex;
+      gap: 10px;
+    }
+
+    .itemHead div {
+      flex: 1;
+      background: lightgray;
+      text-align: center;
+      padding: 30px 0;
+    }
+
+    .Box {
+      background: violet;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="box">
+      <div class="item">One</div>
+
+      <div class="itemHead">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+      </div>
+
+      <div class="Box">Three</div>
+    </div>
+  </div>
+
+</body>
+</html>
